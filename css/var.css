@@ -1,0 +1,6 @@
+:root{
+    --container-bg : linear-gradient(180deg, #f5e6c8 0%, #e8cfa0 100%);
+    --nav-bg: linear-gradient(#f2eded,#f2efef,#e7e0e1);
+    --text-black: #000;
+    --text-white: #fff;
+}

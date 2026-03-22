@@ -6,43 +6,62 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>פיקוד העורף | דף ראשי</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" href="#">
+    <link rel="icon" href="img/logo.svg">
 </head>
 
 <body>
     <nav class="nav">
         <div class="nav__container">
-            <a href="#" class="nav__logo"><img src="" alt=""></a>
-        </div>
+            <div class="nav__container-logo">
+                <a href="#" class="nav__logo"><img src="" alt=""></a>
+            </div>
 
-        <div class="nav__container">
-            <a href="#" class="nav__link">דף ראשי</a>
-            <a href="status.html" class="nav__link">סטטוס</a>
-            <a href="pro.html" class="nav__link">פרו</a>
-            <a href="#guide" class="nav__link">הנחיות</a>
-            <a href="#check-list" class="nav__link">ציוד חירום</a>
-            <a href="#simulator" class="nav__link">סימולטור</a>
+            <div class="nav__container-box">
+                <a href="#" class="nav__link">דף ראשי</a>
+                <a href="#guide" class="nav__link">הנחיות</a>
+                <a href="#check-list" class="nav__link">ציוד חירום</a>
+                <a href="#simulator" class="nav__link">סימולטור</a>
+                <a href="status.html" class="nav__link">סטטוס</a>
+                <a href="pro.html" class="nav__link">פרו</a>
+            </div>
         </div>
     </nav>
 
     <header class="header">
-        <search class="search">
-            <h1 class="header__title">דף ראשי</h1>
-            <label for="search">אנא הקלד את שם הישוב</label>
-            <input type="search" id="search" placeholder="למשל: ירושלים">
-        </search>
+        <div class="header__container">
+            <h1 class="header__title">דף ראשי | מרכז הנחיות חירום</h1>
+
+            <search class="search__container">
+                <label for="search" class="search__label">אנא הקלד את שם הישוב</label>
+                <input type="search" id="search" class="search__input" placeholder="למשל: ירושלים">
+                <ul class="search__results"></ul>
+            </search>
+        </div>
+
+        <div>
+            <img src="img/israel_3d_minimalist_header.png" alt="israel_3d_minimalist" class="header__img">
+        </div>
     </header>
 
     <main class="main">
-        <section class="guide" id="guide"></section>
-        <section class="check-list" id="check-list"></section>
-        <section class="simulator" id="simulator"></section>
+        <section class="guide" id="guide">
+            <div class="container"></div>
+        </section>
+
+        <section class="check-list" id="check-list">
+            <div class="container"></div>
+        </section>
+
+        <section class="simulator" id="simulator">
+            <div class="container"></div>
+        </section>
     </main>
 
+    <footer class="footer"></footer>
 
-    <link rel="stylesheet" href="js/modules/alarm-btn.js">
-    <link rel="stylesheet" href="js/modules/search.js">
-    <link rel="stylesheet" href="js/pages/main.js">
+    <script src="js/modules/search.js"></script>
+    <script src="js/modules/alarm-btn.js"></script>
+    <script src="js/pages/main.js"></script>
 </body>
 
 </html>

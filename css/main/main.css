@@ -1,0 +1,51 @@
+.header{
+    margin-top: 87px;
+    height: 100vh;
+    display: flex;
+    background: linear-gradient(#f2eded,#f2efef,#e7e0e1);
+    justify-content: space-between;
+    
+}
+
+.header__container{
+    position: relative;
+    padding: 15px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.header__img{
+    height: 100%;
+}
+
+.search__container{
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    padding: 15px;
+}
+
+.search__label{
+    padding: 10px;
+}
+
+.search__input{
+    padding: 20px;
+    border-radius: 30px;
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.search__results {
+    margin-top: 10px;
+    padding: 10px 0;
+    list-style: none;
+    background: #fff;
+    border-radius: 20px;
+}
+
+.search__results li {
+    padding: 12px 20px;
+    line-height: 1.4;
+}
